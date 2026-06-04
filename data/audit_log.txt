@@ -1,0 +1,125 @@
+2025-10-25 15:03:01 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:03:25 - FAILED_LOGIN - admin1 - Failed login attempt - count: 1
+2025-10-25 15:03:28 - FAILED_LOGIN - admin1 - Failed login attempt - count: 2
+2025-10-25 15:03:30 - FAILED_LOGIN - admin1 - Failed login attempt - count: 3
+2025-10-25 15:03:36 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:03:52 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:07:29 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:07:44 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:08:26 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-25 15:08:41 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-25 15:08:49 - FAILED_LOGIN - sup1 - Failed login attempt - count: 1
+2025-10-25 15:08:51 - FAILED_LOGIN - sup1 - Failed login attempt - count: 2
+2025-10-25 15:08:54 - FAILED_LOGIN - sup1 - Failed login attempt - count: 3
+2025-10-25 15:11:19 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:11:48 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:12:01 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-25 15:13:08 - FAILED_LOGIN - test - Failed login attempt - count: 1
+2025-10-25 15:13:12 - FAILED_LOGIN - test - Failed login attempt - count: 2
+2025-10-25 15:13:15 - FAILED_LOGIN - test - Failed login attempt - count: 3
+2025-10-25 15:13:20 - FAILED_LOGIN - test - Failed login attempt - count: 4
+2025-10-25 15:13:26 - FAILED_LOGIN - test - Failed login attempt - count: 5
+2025-10-25 15:13:38 - FAILED_LOGIN - sysadmin1 - Failed login attempt - count: 1
+2025-10-25 15:13:40 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:14:46 - FAILED_LOGIN - test1 - Failed login attempt - count: 1
+2025-10-25 15:14:48 - SECURITY - System Admin - Cleared failed login records for user: test1
+2025-10-25 15:15:22 - FAILED_LOGIN - sysadmin123 - Failed login attempt - count: 1
+2025-10-25 15:17:32 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:18:38 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-25 15:19:11 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-25 15:20:07 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:25:34 - FAILED_LOGIN - sysadmin1 - Failed login attempt - count: 1
+2025-10-25 15:25:36 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-25 15:26:27 - SECURITY - System Admin - Cleared failed login records for user: testsysadmin
+2025-10-25 15:29:01 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:29:23 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:31:26 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:32:45 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:33:01 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-25 15:33:23 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-25 15:57:46 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:58:10 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 15:58:33 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-25 16:00:32 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:03:12 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:04:24 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:06:22 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:06:37 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:06:55 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:07:36 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:08:39 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:09:52 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:11:36 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:23:13 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:24:24 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:28:06 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:29:53 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:31:15 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-25 16:38:44 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-25 16:39:51 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-25 16:40:48 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-25 16:42:33 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 00:56:32 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 00:57:09 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 00:58:04 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 00:59:57 - FAILED_LOGIN - student1 - Failed login attempt - count: 1
+2025-10-26 00:59:59 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 01:00:17 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-26 01:00:24 - SECURITY - System Admin - Cleared failed login records for user: sup1
+2025-10-26 01:00:33 - SECURITY - System Admin - Cleared failed login records for user: sup2
+2025-10-26 01:01:10 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 01:01:40 - FAILED_LOGIN - sup2 - Failed login attempt - count: 1
+2025-10-26 01:01:42 - SECURITY - System Admin - Cleared failed login records for user: sup2
+2025-10-26 01:03:02 - SECURITY - System Admin - Cleared failed login records for user: sup2
+2025-10-26 01:06:41 - SECURITY - System Admin - Cleared failed login records for user: sup2
+2025-10-26 01:08:23 - SECURITY - System Admin - Cleared failed login records for user: sup2
+2025-10-26 01:08:46 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 01:12:13 - FAILED_LOGIN - sysAdmin - Failed login attempt - count: 1
+2025-10-26 01:12:23 - FAILED_LOGIN - sysadmin123 - Failed login attempt - count: 1
+2025-10-26 01:12:28 - SECURITY - System Admin - Cleared failed login records for user: sysadmin1
+2025-10-26 01:14:53 - SECURITY - System Admin - Cleared failed login records for user: sysadmin123
+2025-10-26 03:53:03 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 03:53:44 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 03:57:05 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 04:00:09 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 04:01:22 - SECURITY - System Admin - Cleared failed login records for user: admin1
+2025-10-26 04:06:01 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 04:06:24 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 04:06:57 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 04:10:54 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 04:11:57 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 04:15:46 - FAILED_LOGIN - sup1 - Failed login attempt - count: 1
+2025-10-26 04:15:51 - FAILED_LOGIN - sup1 - Failed login attempt - count: 2
+2025-10-26 04:16:05 - FAILED_LOGIN - sup1 - Failed login attempt - count: 3
+2025-10-26 04:16:09 - FAILED_LOGIN - sup1 - Failed login attempt - count: 4
+2025-10-26 04:16:13 - FAILED_LOGIN - sup1 - Failed login attempt - count: 5
+2025-10-26 04:16:18 - FAILED_LOGIN - sup1 - Failed login attempt - count: 6
+2025-10-26 04:16:29 - FAILED_LOGIN - sup1 - Failed login attempt - count: 1
+2025-10-26 04:16:50 - FAILED_LOGIN - sup2 - Failed login attempt - count: 1
+2025-10-26 04:16:58 - SECURITY - System Admin - Cleared failed login records for user: student1
+2025-10-26 04:19:10 - SECURITY - System Admin - Cleared failed login records for user: supervisor01
+2025-10-26 04:20:52 - SECURITY - System Admin - Cleared failed login records for user: facultyadmin01
+2025-10-26 04:21:52 - SECURITY - System Admin - Cleared failed login records for user: sysadmin01
+2025-10-26 04:22:30 - USER_CREATION - sysadmin01 - Created new student user: test
+2025-10-26 04:22:49 - USER_CREATION - sysadmin01 - Created new supervisor user: test2
+2025-10-26 04:23:00 - USER_CREATION - sysadmin01 - Created new faculty_admin user: t
+2025-10-26 04:23:27 - SECURITY - System Admin - Cleared failed login records for user: supervisor01
+2025-10-26 04:24:13 - SECURITY - System Admin - Cleared failed login records for user: student01
+2025-10-26 04:25:24 - SECURITY - System Admin - Cleared failed login records for user: student02
+2025-10-26 04:27:02 - SECURITY - System Admin - Cleared failed login records for user: fa1
+2025-10-26 04:27:42 - FAILED_LOGIN - sup1 - Failed login attempt - count: 1
+2025-10-26 04:27:48 - SECURITY - System Admin - Cleared failed login records for user: sup01
+2025-10-26 04:28:18 - SECURITY - System Admin - Cleared failed login records for user: stu02
+2025-10-26 04:28:51 - SECURITY - System Admin - Cleared failed login records for user: sup01
+2025-10-26 04:29:24 - FAILED_LOGIN - sup01 - Failed login attempt - count: 1
+2025-10-26 04:29:30 - SECURITY - System Admin - Cleared failed login records for user: sup01
+2025-10-26 04:35:19 - SECURITY - System Admin - Cleared failed login records for user: sup01
+2025-10-26 04:37:53 - SECURITY - System Admin - Cleared failed login records for user: stu01
+2025-10-26 04:38:13 - SECURITY - System Admin - Cleared failed login records for user: stu02
+2025-10-26 04:42:13 - SECURITY - System Admin - Cleared failed login records for user: stu01
+2025-10-26 04:42:26 - SECURITY - System Admin - Cleared failed login records for user: stu02
+2025-10-31 16:32:01 - FAILED_LOGIN - kmkmk - Failed login attempt - count: 1
+2025-11-01 21:29:16 - SECURITY - System Admin - Cleared failed login records for user: sa1
+2025-11-02 00:11:06 - SECURITY - System Admin - Cleared failed login records for user: sa1
+2025-11-02 00:14:57 - USER_CREATION - sa1 - Created new student user: stu03
+2025-11-02 00:16:35 - USER_DELETION - sa1 - Deleted user: stu03

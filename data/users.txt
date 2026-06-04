@@ -1,0 +1,9 @@
+sa1,admin123,system_admin,John Doe,john.doe@university.edu,IT Department,123-456-7890
+fa1,admin123,faculty_admin,Jane Smith,jane.smith@university.edu
+sup01,super123,supervisor,Dr. Alan Wong,alan.wong@university.edu,Computer Science,Programming
+sup02,super456,supervisor,Dr. Lisa Chen,lisa.chen@university.edu,Mathematics,Calculus
+stu01,stu123,student,Michael Lee,michael.lee@student.edu,supervisor01;supervisor02,2023 Fall,Computer Science
+stu02,stu456,student,Sarah Tan,sarah.tan@student.edu,supervisor01,2024 Spring,Data Science
+test,123,student,test,test@gmail.com,,311,Computing
+test2,test2,supervisor,test2,test2,Computing Department,Computer Science
+t,t,faculty_admin,t,t
